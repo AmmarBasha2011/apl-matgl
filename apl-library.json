@@ -1,20 +1,20 @@
 {
-  "name": "matgl",
-  "package": "matgl",
-  "version": "1.0.0",
-  "title": "مكتبة matgl للغة APL",
-  "description": "مكتبة matgl للغة APL. كلمات عربية للغة APL تلف حزمة matgl.",
-  "entry": "matgl_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "matgl"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "matgl"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-matgl"
+ "name": "matgl",
+ "package": "matgl",
+ "version": "1.0.0",
+ "title": "مكتبة matgl للغة APL",
+ "description": "تعلّم عميق على الرسوم لعلوم المواد بأسماء عربية: إمكانات الطاقة وذاكرتها.",
+ "entry": "matgl_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "matgl"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "matgl"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-matgl"
 }
